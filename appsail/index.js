@@ -17,13 +17,13 @@ const app = express();
 
 // CORS MUST COME BEFORE ROUTES
 app.use(cors({
-  origin: "http://localhost:5173",
-  methods: ["GET", "POST", "PUT", "DELETE", "OPTIONS"],
+  origin: [
+    "http://localhost:5173",
+    "https://blogwebdemo-saiyppmz.onslate.in"
+  ],
+  methods: ["GET", "POST", "PUT", "DELETE"],
   allowedHeaders: ["Content-Type", "Authorization"],
 }));
-
-// Explicit preflight handling (important for Catalyst)
-app.options("*", cors());
 
 // middleware
 app.use(express.json());
