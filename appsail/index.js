@@ -1,6 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
-const cors = require('cors');
+// const cors = require('cors');
 require('dotenv').config();
 
 // Database config
@@ -16,11 +16,11 @@ const blogRoute = require('./routes/blogRoute');
 const app = express();
 
 // CORS MUST COME BEFORE ROUTES
-app.use(cors({
-  origin: true,
-  methods: ["GET", "POST", "PUT", "DELETE"],
-  allowedHeaders: ["Content-Type", "Authorization"],
-}));
+// app.use(cors({
+//   origin: true,
+//   methods: ["GET", "POST", "PUT", "DELETE"],
+//   allowedHeaders: ["Content-Type", "Authorization"],
+// }));
 
 // middleware
 app.use(express.json());
